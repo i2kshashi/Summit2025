@@ -1,0 +1,11 @@
+name: summit-experiment
+
+docker_env:
+  image: quay.io/i2kshashi/summit/summit-experiment:latest
+
+entry_points:
+
+    main:
+        parameters:
+            path: str
+        command: "uv -n run -m Summit.training.main --input_data_path {path}"
